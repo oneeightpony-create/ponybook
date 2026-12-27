@@ -16,9 +16,6 @@ hide:
 </div>
 </div>
 
-!!! note "English edition in progress"
-    The main chapters and reference tables are translated. Seven detailed research reports are still available in German only; their English pages clearly identify this status and link to the original.
-
 <h2 class="pb-section-heading">Explore PonyBook</h2>
 
 <div class="pb-chapter-grid">
