@@ -1,0 +1,40 @@
+site_name: PonyBook
+site_description: Digitales Werkstatt- und Reisehandbuch der Honda CB125R JC95
+site_author: Martin Buchner
+
+theme:
+  name: material
+  language: de
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Start: index.md
+  - Motorrad:
+      - Uebersicht: 01-motorrad/index.md
+  - Drehmomente: 02-drehmomente/index.md
+  - Wartung: 03-wartung/index.md
+  - Umbauten:
+      - Uebersicht: 04-umbauten/index.md
+      - Lenker: 04-umbauten/lenker/index.md
+      - Reifen: 04-umbauten/reifen/index.md
+      - Fahrwerk: 04-umbauten/fahrwerk/index.md
+      - Schutz: 04-umbauten/schutz/index.md
+      - Gepaeck: 04-umbauten/gepaeck/index.md
+      - Elektrik: 04-umbauten/elektrik/index.md
+  - Teile: 05-teile/index.md
+  - Camping: 06-camping/index.md
+  - Navigation: 07-navigation/index.md
+  - Touren: 08-touren/index.md
+  - Kosten: 09-kosten/index.md
+  - Probleme und Loesungen: 10-probleme-und-loesungen/index.md
+  - Ideen: 99-ideen/index.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true

@@ -1,0 +1,8 @@
+:root{
+--pb-primary:#2563EB;
+--pb-dark:#0F172A;
+--pb-accent:#F97316;
+--pb-bg:#F8FAFC;
+}
+.hero{text-align:center;padding:2rem;}
+.pb-card{border-radius:14px;}

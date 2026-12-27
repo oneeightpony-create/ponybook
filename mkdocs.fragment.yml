@@ -1,0 +1,4 @@
+# Diese Einstellungen später in mkdocs.yml übernehmen
+
+extra_css:
+  - assets/css/ponybook.css

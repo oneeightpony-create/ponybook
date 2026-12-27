@@ -1,0 +1,39 @@
+PONYBOOK v1.0 – CONTENT READY
+=============================
+
+WICHTIG:
+Dieses Paket ist der letzte große Layout- und Strukturumbau.
+Danach beginnen wir mit den Inhalten.
+
+INSTALLATION
+
+1. Beende MkDocs nicht zwingend; es darf weiterlaufen.
+
+2. Sichere deinen aktuellen Ordner C:\Git\PonyBook oder committe zuerst.
+
+3. Entpacke den INHALT dieses ZIP direkt nach:
+   C:\Git\PonyBook
+
+4. Bei Rückfrage vorhandene Dateien überschreiben.
+
+5. Browser aktualisieren:
+   http://127.0.0.1:8085
+
+6. Falls MkDocs neu gestartet werden muss:
+   py -m mkdocs serve -a 127.0.0.1:8085
+
+7. GitHub Desktop Commit
+
+Summary:
+Release PonyBook v1.0 Content Ready
+
+Description:
+- Finalized PonyBook layout and navigation
+- Added complete content architecture
+- Added templates for parts and modifications
+- Added visible v1.0 version
+- Prepared repository for chronological content migration
+
+HINWEIS:
+Bestehende alte Ordner werden durch das Entpacken nicht automatisch gelöscht.
+Sie können später nach erfolgreicher Prüfung manuell bereinigt werden.

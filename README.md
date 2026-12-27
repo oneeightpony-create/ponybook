@@ -1,2 +1,2 @@
-# ponybook
-Honda CB125R – OneEightPony Technical Knowledge Base
+# PonyBook
+Digital workshop manual and adventure build documentation.

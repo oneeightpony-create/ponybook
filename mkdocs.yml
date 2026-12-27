@@ -1,0 +1,95 @@
+site_name: PonyBook
+site_description: Digitales Werkstatt-, Umbau- und Reisehandbuch der Honda CB125R JC95
+site_author: Martin Buchner
+copyright: "© 2026 PonyBook · Build · Ride · Camp · Repeat · v1.0 Content Ready · 42"
+
+theme:
+  name: material
+  language: de
+  logo: assets/images/ponybook-logo.svg
+  favicon: assets/images/ponybook-logo.svg
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: white
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Dunkles Design aktivieren
+    - scheme: slate
+      primary: black
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Helles Design aktivieren
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Start: index.md
+  - Motorrad:
+      - Übersicht: 01-motorrad/index.md
+      - Technische Daten: 01-motorrad/technische-daten.md
+      - Ausgangszustand: 01-motorrad/ausgangszustand.md
+      - Servicehistorie: 01-motorrad/servicehistorie.md
+  - Werkstatt:
+      - Übersicht: 02-werkstatt/index.md
+      - Drehmomente: 02-werkstatt/drehmomente.md
+      - Wartung: 02-werkstatt/wartung.md
+      - Werkzeuge: 02-werkstatt/werkzeuge.md
+  - Umbauten:
+      - Übersicht: 03-umbauten/index.md
+      - Lenker: 03-umbauten/lenker.md
+      - Reifen: 03-umbauten/reifen.md
+      - Fahrwerk: 03-umbauten/fahrwerk.md
+      - Schutz: 03-umbauten/schutz.md
+      - Gepäck: 03-umbauten/gepaeck.md
+      - Elektrik: 03-umbauten/elektrik.md
+      - Navigation und OBD: 03-umbauten/navigation-obd.md
+  - Teile:
+      - Übersicht: 04-teile/index.md
+      - Teileliste: 04-teile/teileliste.md
+      - Hersteller: 04-teile/hersteller.md
+      - Wunschliste: 04-teile/wunschliste.md
+  - Kosten:
+      - Übersicht: 05-kosten/index.md
+      - Käufe: 05-kosten/kaeufe.md
+      - Budget: 05-kosten/budget.md
+  - Reisen:
+      - Übersicht: 06-reisen/index.md
+      - Camping: 06-reisen/camping.md
+      - Touren: 06-reisen/touren.md
+      - TET und ACT: 06-reisen/tet-act.md
+      - Packlisten: 06-reisen/packlisten.md
+  - Galerie: 07-galerie/index.md
+  - Downloads: 08-downloads/index.md
+  - Chronik: 09-chronik/index.md
+  - Über PonyBook: 10-ueber/index.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/martinbuchnergmx/PonyBook
