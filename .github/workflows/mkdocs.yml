@@ -1,4 +1,4 @@
-name: PonyBook MkDocs
+name: PonyBook MkDocs and Pages
 on:
   push:
     branches: [main]
@@ -6,8 +6,8 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: ponybook-mkdocs
-  cancel-in-progress: true
+  group: ponybook-mkdocs-pages
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,10 +26,22 @@ jobs:
         run: python -m mkdocs build --clean
       - name: HTML-Startseite prüfen
         run: test -s site/index.html
-      - name: Privates Build-Artefakt sichern
-        uses: actions/upload-artifact@v4
+      - name: Website für GitHub Pages bereitstellen
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: ponybook-mkdocs
           path: site
-          if-no-files-found: error
-          retention-days: 7
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: PonyBook veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4
