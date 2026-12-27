@@ -68,7 +68,7 @@ for entry in nav_entries:
         if path.parent == ROOT:
             page_url = BASE
         # Check that both generated language editions load the social styling and
-        # local opt-in player, using the same relative audio resolution as JS.
+        # local anthem player, using the same relative audio resolution as JS.
         expected = ("stylesheets/social.css", "stylesheets/pony-hymne.css", "javascripts/pony-hymne.js")
         custom = []
         for name in expected:

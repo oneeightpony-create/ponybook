@@ -7,16 +7,20 @@ const fs = require("node:fs");
 const code = fs.readFileSync(path.join(__dirname, "../docs/javascripts/pony-hymne.js"), "utf8");
 const loop = () => new Promise(resolve => setImmediate(resolve));
 
-function environment({ ok = true, type = "audio/mpeg", source } = {}) {
+function environment({ ok = true, type = "audio/mpeg", source, block = false, preferences = null, analyse = false } = {}) {
   let header;
   let fetchCount = 0;
   let audioCount = 0;
   let playCount = 0;
   let active;
   let remount;
+  let permitted = !block;
+  let prefs = preferences;
+  const docEvents = {};
+  let raf; let frames = 0;
   const windowEvents = {};
   class Element {
-    constructor(tag) { this.tag = tag; this.children = []; this.events = {}; this.attributes = {}; }
+    constructor(tag) { this.tag = tag; this.children = []; this.events = {}; this.attributes = {}; this.style = { values: {}, setProperty(k,v){ this.values[k]=v; } }; }
     setAttribute(k,v) { this.attributes[k] = v; }
     append(...children) { for(const child of children){ child.parentNode=this; this.children.push(child); } }
     insertBefore(child, before) { child.parentNode=this; this.children.splice(this.children.indexOf(before),0,child); }
@@ -30,7 +34,7 @@ function environment({ ok = true, type = "audio/mpeg", source } = {}) {
   class AudioMock {
     constructor(){audioCount++;active=this;this.paused=true;this.currentTime=0;this.events={};}
     addEventListener(name,fn){this.events[name]=fn;}
-    play(){playCount++;this.paused=false;this.events.play?.();return Promise.resolve();}
+    play(){playCount++;if(!permitted)return Promise.reject(new Error("NotAllowedError"));this.paused=false;this.events.play?.();return Promise.resolve();}
     pause(){this.paused=true;this.events.pause?.();}
   }
   const context = {
@@ -38,17 +42,23 @@ function environment({ ok = true, type = "audio/mpeg", source } = {}) {
       currentScript:{ src:"https://example.test/ponybook/javascripts/pony-hymne.js" },
       documentElement:{lang:"de"},
       querySelector:()=>header,
-      createElement:tag=>new Element(tag)
+      createElement:tag=>new Element(tag),
+      addEventListener(name,fn){docEvents[name]=fn;}
     },
     fetch:async()=>{fetchCount++;return {ok,headers:{get:()=>type}};},
     Audio:AudioMock, window:{addEventListener(name,fn){windowEvents[name]=fn;}},
+    localStorage:{getItem:()=>prefs,setItem(k,v){prefs=v;}},
+    requestAnimationFrame(fn){raf=fn;return ++frames;},cancelAnimationFrame(){raf=null;},
     sessionStorage:{getItem:()=>null,setItem(){}},
     document$:{subscribe(fn){remount=fn;fn();}}
   };
+  if(analyse) context.window.AudioContext=class { constructor(){this.state="running";this.sampleRate=48000;this.destination={};} createMediaElementSource(){return {connect(){}};} createAnalyser(){return {fftSize:1024,frequencyBinCount:512,connect(){},getByteFrequencyData(a){for(let i=0;i<a.length;i++)a[i]=i%2?70:180;}};} createGain(){return {gain:{value:1},connect(){}};} };
   vm.runInNewContext(source ?? code, context);
   return { get fetchCount(){return fetchCount;}, get audioCount(){return audioCount;}, get playCount(){return playCount;},
     get header(){return header;}, get control(){return header.querySelector(".pb-hymn");}, get audio(){return active;},
-    changeChapter(){newHeader();remount();}, pagehide(){windowEvents.pagehide?.();}, context };
+    changeChapter(){newHeader();remount();}, pagehide(){windowEvents.pagehide?.();},
+    gesture(){permitted=true;docEvents.click?.({target:{}});}, videoPlay(v){docEvents.play?.({target:v});}, videoStop(v){docEvents.pause?.({target:v});},
+    get prefs(){return JSON.parse(prefs||"{}");}, tick(){raf?.();}, context };
 }
 test("No configuration means no request or button", async()=>{
   const e=environment({source:code.replace(/const AUDIO_ASSET = "[^"]*";/, 'const AUDIO_ASSET = "";')});
@@ -59,27 +69,34 @@ test("Absent or misleading HTML response never creates a player",async()=>{
     const e=environment(options);await loop();assert.equal(e.fetchCount,1);assert.equal(e.audioCount,0);assert.equal(e.control,undefined);
   }
 });
-test("User opt-in only, quiet default and persistent playback through chapter changes",async()=>{
-  const e=environment(); await loop();
-  assert.equal(e.audioCount,1); assert.equal(e.playCount,0);
-  assert.equal(e.audio.preload,"none");assert.equal(e.audio.volume,0.12);
-  const btn=e.control.querySelector(".pb-hymn-toggle");
-  assert.equal(btn.attributes["aria-pressed"],"false");
-  btn.events.click(); await loop(); assert.equal(e.playCount,1); assert.equal(btn.attributes["aria-pressed"],"true");
-  e.changeChapter(); assert.equal(e.audioCount,1);assert.equal(e.playCount,1);
-  assert.equal(e.control.querySelector(".pb-hymn-toggle").attributes["aria-pressed"],"true");
-  e.control.querySelector(".pb-hymn-toggle").events.click();assert.equal(e.audio.paused,true);
-});
-test("Player controls use English labels and hide on an audio load error",async()=>{
-  const e=environment();await loop();e.context.document.documentElement.lang="en";e.changeChapter();
-  assert.equal(e.control.querySelector(".pb-hymn-toggle").attributes["aria-label"],"Play the OneEightPony anthem");
-  e.audio.events.error();assert.equal(e.control,undefined);
-});
 
-test("Page hide stops playback without auto-resuming from BFCache",async()=>{
-  const e=environment();await loop();
-  e.control.querySelector(".pb-hymn-toggle").events.click();await loop();
-  assert.equal(e.audio.paused,false);
-  e.pagehide();assert.equal(e.audio.paused,true);assert.equal(e.playCount,1);
-  assert.equal(e.control.querySelector(".pb-hymn-toggle").attributes["aria-pressed"],"false");
+test("Attempts quiet autoplay; manual pause persists and chapter mount keeps audio",async()=>{
+ const e=environment();await loop();
+ assert.equal(e.playCount,1);assert.equal(e.audio.volume,.08);assert.equal(e.audio.paused,false);
+ const btn=e.control.querySelector(".pb-hymn-toggle");
+ assert.equal(btn.attributes["aria-pressed"],"true");
+ assert.equal(btn.querySelector(".pb-hymn-icon").children.length,5);
+ e.changeChapter();assert.equal(e.audioCount,1);assert.equal(e.playCount,1);
+ e.control.querySelector(".pb-hymn-toggle").events.click();
+ assert.equal(e.audio.paused,true);assert.equal(e.prefs.enabled,false);
+ e.gesture();await loop();assert.equal(e.playCount,1);
+ const revisit=environment({preferences:JSON.stringify(e.prefs)});await loop();assert.equal(revisit.playCount,0);
+});
+test("Browser-blocked autoplay starts at first interaction",async()=>{
+ const e=environment({block:true});await loop();assert.equal(e.audio.paused,true);
+ assert.equal(e.control.querySelector(".pb-hymn-toggle").attributes["data-state"],"ready");
+ e.gesture();await loop();assert.equal(e.audio.paused,false);assert.equal(e.playCount,2);
+});
+test("English labels, video pauses and restores music, pagehide and errors",async()=>{
+ const e=environment();await loop();e.context.document.documentElement.lang="en";e.changeChapter();
+ assert.equal(e.control.querySelector(".pb-hymn-toggle").attributes["aria-label"],"Pause the OneEightPony anthem");
+ const v={tagName:"VIDEO"};e.videoPlay(v);assert.equal(e.audio.paused,true);e.videoStop(v);await loop();assert.equal(e.audio.paused,false);
+ e.pagehide();assert.equal(e.audio.paused,true);e.audio.events.error();assert.equal(e.control,undefined);
+});
+test("Equalizer uses analyser samples and gain retains quiet volume",async()=>{
+ const e=environment({analyse:true});await loop();assert.equal(e.audio.volume,1);
+ const bars=e.control.querySelector(".pb-hymn-toggle").querySelector(".pb-hymn-icon").children;
+ const initial=bars.map(x=>x.style.values["--pb-level"]);e.tick();
+ assert.notDeepEqual(bars.map(x=>x.style.values["--pb-level"]),initial);
+ assert.ok(bars.every(x=>Number(x.style.values["--pb-level"])>=.13));
 });
