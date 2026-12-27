@@ -14,9 +14,6 @@ PonyBook is a public work and project handbook, originally written in German. Th
 <a class="pb-chapter-card" href="maps-rechercheplan/"><span class="pb-card-title">Research plan</span><span class="pb-card-description">Further questions and checks.</span><span class="pb-card-link">Open <span aria-hidden="true">→</span></span></a>
 </div>
 
-!!! note "Research report translations in progress"
-    The seven detailed reports are not yet translated. Their English navigation entries link to an explicit translation-status page with the German original. Technical chapter translations are available separately.
-
 ## Applicable vehicle
 
 CB125R JC95, internal sales name CBF125NA, 2024 model year, ED (Europe), first registered 2025. Manual 62K98500. Treat related models and older variants separately.

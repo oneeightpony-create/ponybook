@@ -8,7 +8,7 @@ hide:
 <p>OneEightPony's digital workshop, modification and travel handbook.</p>
 </div>
 
-PonyBook accompanies the adventure project with the Honda CB125R JC95. It documents technical data, project decisions, research and experiences – originally in German and now being translated into English.
+PonyBook accompanies the adventure project with the Honda CB125R JC95. It documents technical data, project decisions, research and experiences – in German and English.
 
 - [Instagram & adventures in PonyBook](../12-community/index.md)
 - [Instagram – @oneeightpony](https://www.instagram.com/oneeightpony/)

@@ -1,6 +1,6 @@
 # Quellen, Nachweise und offene Punkte
 
-PonyBook ist ein öffentliches, deutschsprachiges Arbeits- und Projekthandbuch. Die hier zusammengeführten Notizen sind keine vollständige Hersteller-Reparaturanleitung. Die Honda MAPS-Originaldaten wurden laut Projektberichten am 27.12.2026 eingesehen; in diesem Import wurden die gespeicherten Berichte gelesen und gegeneinander abgeglichen, nicht der kostenpflichtige MAPS-Zugang erneut geöffnet.
+PonyBook ist ein öffentliches, zweisprachiges Arbeits- und Projekthandbuch (Deutsch und Englisch). Die hier zusammengeführten Notizen sind keine vollständige Hersteller-Reparaturanleitung. Die Honda MAPS-Originaldaten wurden laut Projektberichten am 27.12.2026 eingesehen; in diesem Import wurden die gespeicherten Berichte gelesen und gegeneinander abgeglichen, nicht der kostenpflichtige MAPS-Zugang erneut geöffnet.
 
 <h2 class="pb-section-heading">Rechercheberichte</h2>
 

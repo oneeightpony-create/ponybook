@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2 – OneEightPony bilingual
+
+**27 December 2026**
+
+- All 45 navigation pages in German and English, including the seven Honda MAPS/MaRIS research reports.
+- Language switcher on every page; existing German URLs remain unchanged.
+- Dedicated Instagram & adventures chapter and direct profile link.
+- Optional OneEightPony anthem; playback can be resumed from the saved position after navigating to another page.
+- Shared build and link checks for both language editions and audio functionality tests.
+
 ## v1.1 – Technical foundations from the Honda Library
 
 **27 December 2026**
