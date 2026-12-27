@@ -69,7 +69,7 @@ for entry in nav_entries:
             page_url = BASE
         # Check that both generated language editions load the social styling and
         # local anthem player, using the same relative audio resolution as JS.
-        expected = ("stylesheets/social.css", "stylesheets/pony-hymne-v2.css", "javascripts/pony-hymne-v2.js")
+        expected = ("stylesheets/social.css", "stylesheets/pony-hymne-v2.css", "javascripts/pony-hymne-v3.js")
         custom = []
         for name in expected:
             found = [url for url in page.styles + page.scripts if urlsplit(url).path.endswith(name)]

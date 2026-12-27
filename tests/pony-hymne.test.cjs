@@ -4,10 +4,10 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const path = require("node:path");
 const fs = require("node:fs");
-const code = fs.readFileSync(path.join(__dirname, "../docs/javascripts/pony-hymne-v2.js"), "utf8");
+const code = fs.readFileSync(path.join(__dirname, "../docs/javascripts/pony-hymne-v3.js"), "utf8");
 const loop = () => new Promise(resolve => setImmediate(resolve));
 
-function environment({ ok = true, type = "audio/mpeg", source, block = false, preferences = null, analyse = false } = {}) {
+function environment({ ok = true, type = "audio/mpeg", source, block = false, preferences = null, analyse = false, reduced = false } = {}) {
   let header;
   let fetchCount = 0;
   let audioCount = 0;
@@ -39,7 +39,7 @@ function environment({ ok = true, type = "audio/mpeg", source, block = false, pr
   }
   const context = {
     URL, location:{origin:"https://example.test"}, document:{
-      currentScript:{ src:"https://example.test/ponybook/javascripts/pony-hymne-v2.js" },
+      currentScript:{ src:"https://example.test/ponybook/javascripts/pony-hymne-v3.js" },
       documentElement:{lang:"de"},
       querySelector:()=>header,
       createElement:tag=>new Element(tag),
@@ -53,6 +53,7 @@ function environment({ ok = true, type = "audio/mpeg", source, block = false, pr
     document$:{subscribe(fn){remount=fn;fn();}}
   };
   if(analyse) context.window.AudioContext=class { constructor(){this.state="running";this.sampleRate=48000;this.destination={};} createMediaElementSource(){return {connect(){}};} createAnalyser(){return {fftSize:1024,frequencyBinCount:512,connect(){},getByteFrequencyData(a){for(let i=0;i<a.length;i++)a[i]=i%2?70:180;}};} createGain(){return {gain:{value:1},connect(){}};} };
+  context.window.matchMedia=()=>({matches:reduced});
   vm.runInNewContext(source ?? code, context);
   return { get fetchCount(){return fetchCount;}, get audioCount(){return audioCount;}, get playCount(){return playCount;},
     get header(){return header;}, get control(){return header.querySelector(".pb-hymn");}, get audio(){return active;},
@@ -99,4 +100,11 @@ test("Equalizer uses analyser samples and gain retains quiet volume",async()=>{
  const initial=bars.map(x=>x.style.values["--pb-level"]);e.tick();
  assert.notDeepEqual(bars.map(x=>x.style.values["--pb-level"]),initial);
  assert.ok(bars.every(x=>Number(x.style.values["--pb-level"])>=.13));
+});
+
+test("Reduced motion still gives gentle real frequency feedback",async()=>{
+ const e=environment({analyse:true,reduced:true});await loop();
+ const bars=e.control.querySelector(".pb-hymn-toggle").querySelector(".pb-hymn-icon").children;
+ const initial=bars.map(x=>x.style.values["--pb-level"]);e.tick();
+ assert.notDeepEqual(bars.map(x=>x.style.values["--pb-level"]),initial);
 });
