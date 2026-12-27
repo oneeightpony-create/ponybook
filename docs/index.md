@@ -7,16 +7,16 @@ hide:
 <div class="pb-brand">
 <img src="assets/images/ponybook-logo.svg" alt="PonyBook 42 Logo">
 <div>
-<div class="pb-kicker">Digital Adventure Workshop</div>
+<div class="pb-kicker">Digitales Abenteuer-Werkstatthandbuch</div>
 
 # PonyBook
 
-<div class="pb-subtitle">Honda CB125R Adventure Build</div>
-<div class="pb-claim">Build · Ride · Camp · Repeat</div>
+<div class="pb-subtitle">Honda CB125R · Adventure-Projekt</div>
+<div class="pb-claim">Bauen · Fahren · Campen · Wiederholen</div>
 
 Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.
 
-<div class="pb-version">Aktuelle Version <strong>v1.0</strong> · Content Ready · 42</div>
+<div class="pb-version">Aktuelle Version <strong>v1.1</strong> · Technische Daten · 42</div>
 </div>
 </div>
 </div>
@@ -41,18 +41,18 @@ Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.
 
 <div class="pb-stats">
 <div class="pb-stat"><strong>10.000+</strong><span>Kilometer</span></div>
-<div class="pb-stat"><strong>0</strong><span>dokumentierte Umbauten</span></div>
-<div class="pb-stat"><strong>0</strong><span>verifizierte Drehmomente</span></div>
-<div class="pb-stat"><strong>0 €</strong><span>erfasste Kosten</span></div>
+<div class="pb-stat"><strong>JC95</strong><span>Modelljahr 2024 ED</span></div>
+<div class="pb-stat"><strong>7</strong><span>eingearbeitete MAPS-Rechercheberichte</span></div>
+<div class="pb-stat"><strong>1</strong><span>zentrale Drehmomenttabelle</span></div>
 <div class="pb-stat"><strong>3</strong><span>Touren / Abenteuer</span></div>
-<div class="pb-stat"><strong>0</strong><span>Fotos im PonyBook</span></div>
-<div class="pb-stat"><strong>v1.0</strong><span>Content Ready</span></div>
+<div class="pb-stat"><strong>62K98500</strong><span>Honda-Handbuch-ID</span></div>
+<div class="pb-stat"><strong>v1.1</strong><span>Technische Daten</span></div>
 </div>
 
 <div class="pb-panels">
 
 <div class="pb-panel">
-<h3>Ab jetzt wird gefüllt</h3>
+<h3>Technische Grundlagen eingearbeitet</h3>
 
 - Kauf und Ausgangszustand
 - technische Daten und Service
@@ -64,14 +64,14 @@ Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.
 </div>
 
 <div class="pb-panel">
-<h3>Projektfortschritt: 42 %</h3>
-<div class="pb-progress"><span></span></div>
+<h3>Projektstand: technische Grundlagen</h3>
+
 <div class="pb-checks">
 <div class="done">Git & GitHub</div>
 <div class="done">MkDocs</div>
 <div class="done">Branding</div>
 <div class="done">Struktur</div>
-<div class="open">Inhalte</div>
+<div class="done">Erste technische Daten und Quellen</div>
 <div class="open">Langzeiterfahrung</div>
 </div>
 </div>
@@ -79,9 +79,11 @@ Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.
 <div class="pb-panel">
 <h3>Aktuelle Version</h3>
 
-## v1.0 – Content Ready
+## v1.1 – Technische Daten
 
-Das Layout ist fertig. Ab jetzt wächst PonyBook über Inhalte.
+Werkstattdaten, Drehmomente, Fahrzeugtechnik und Recherche zu Showa, Bordnetz und OBD2 verfügbar. Offene Werte sind gekennzeichnet.
+
+[Quellen und Recherche](11-quellen/index.md)
 
 **42:** Die Antwort ist unterwegs.
 </div>

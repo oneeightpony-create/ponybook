@@ -1,7 +1,7 @@
 site_name: PonyBook
 site_description: Digitales Werkstatt-, Umbau- und Reisehandbuch der Honda CB125R JC95
 site_author: Martin Buchner
-copyright: "© 2026 PonyBook · Build · Ride · Camp · Repeat · v1.0 Content Ready · 42"
+copyright: "© 2026 PonyBook · Bauen · Fahren · Campen · v1.1 Technische Daten · 42"
 
 theme:
   name: material
@@ -44,6 +44,8 @@ nav:
       - Übersicht: 02-werkstatt/index.md
       - Drehmomente: 02-werkstatt/drehmomente.md
       - Wartung: 02-werkstatt/wartung.md
+      - Bremse und ABS: 02-werkstatt/bremse-abs.md
+      - Abgasregelung: 02-werkstatt/abgassystem.md
       - Werkzeuge: 02-werkstatt/werkzeuge.md
   - Umbauten:
       - Übersicht: 03-umbauten/index.md
@@ -73,7 +75,16 @@ nav:
   - Downloads: 08-downloads/index.md
   - Chronik: 09-chronik/index.md
   - Über PonyBook: 10-ueber/index.md
-  - Changelog: changelog.md
+  - Quellen und Recherche:
+      - Quellenübersicht: 11-quellen/index.md
+      - MAPS-Praxistest: 11-quellen/maps-praxistest.md
+      - Werkstatt und Elektrik: 11-quellen/werkstatt-elektrik.md
+      - Showa Detailvergleich: 11-quellen/showa-detailvergleich.md
+      - Schaltplan und Sonden: 11-quellen/schaltplan-sonden.md
+      - Zubehöranschluss: 11-quellen/zubehoeranschluss.md
+      - MaRIS Vorrecherche: 11-quellen/maris-vorrecherche.md
+      - Rechercheplan: 11-quellen/maps-rechercheplan.md
+  - Änderungsverlauf: changelog.md
 
 markdown_extensions:
   - admonition
@@ -92,4 +103,4 @@ extra:
   generator: false
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/martinbuchnergmx/PonyBook
+      link: https://github.com/oneeightpony-create/ponybook

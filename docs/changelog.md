@@ -1,4 +1,15 @@
-# Changelog
+# Änderungsverlauf
+
+## v1.1 – Technische Grundlagen aus der Honda-Library
+
+**27. Dezember 2026**
+
+- sieben eigene Honda-MAPS/MaRIS-Rechercheberichte übernommen und deutschsprachig verlinkt
+- Modelljahr 2024 ED eindeutig von Erstzulassung 2025 getrennt
+- zentrale Drehmomenttabelle mit Korrekturen älterer Werte
+- technische Daten, Wartung, Fahrwerk, Bremse, ABS, Bordnetz, OBD2 und Abgassystem ergänzt
+- ausgewählte Zubehörreferenzen und Quellenstatus dokumentiert
+- Navigation und Repository-Link aktualisiert; historische Quellen bleiben erhalten
 
 ## v1.0 – Content Ready
 
