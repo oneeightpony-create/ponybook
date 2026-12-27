@@ -15,6 +15,7 @@ class Page(HTMLParser):
         self.links = []
         self.scripts = []
         self.styles = []
+        self.videos = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "html":
@@ -22,6 +23,14 @@ class Page(HTMLParser):
         if tag == "a" and attrs.get("href"):
             self.links.append(attrs["href"])
         if tag == "img" and attrs.get("src"):
+            self.links.append(attrs["src"])
+        if tag == "video":
+            self.videos.append(attrs)
+            if attrs.get("poster"):
+                self.links.append(attrs["poster"])
+            if attrs.get("src"):
+                self.links.append(attrs["src"])
+        if tag == "source" and attrs.get("src"):
             self.links.append(attrs["src"])
         if tag == "script" and attrs.get("src"):
             self.scripts.append(attrs["src"])
@@ -77,6 +86,16 @@ for entry in nav_entries:
             expected_social_url = BASE + ("en/" if lang == "en" else "") + "12-community/"
             if not any(urljoin(page_url, link) == expected_social_url for link in page.links):
                 errors.append(f"Missing same-language Instagram chapter link on {path}")
+        if entry == "12-community/index.md":
+            reel = "https://www.instagram.com/oneeightpony/reel/DhOdB9fhgGw/"
+            if reel not in page.links:
+                errors.append(f"Missing original Instagram reel on {path}")
+            if len(page.videos) != 1 or any("autoplay" in v or "controls" not in v for v in page.videos):
+                errors.append(f"Expected one opt-in video on {path}")
+            for ext in ("mp4", "jpg"):
+                asset = BASE + f"assets/videos/oneeightpony-redline-diva-reel.{ext}"
+                if not any(urljoin(page_url, l) == asset for l in page.links):
+                    errors.append(f"Missing reel asset on {path}: {ext}")
         for link in page.links + custom:
             target = urlsplit(urljoin(page_url, link))
             if target.hostname != "oneeightpony-create.github.io":

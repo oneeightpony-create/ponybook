@@ -19,7 +19,21 @@ hide:
 
 ## Beiträge & Reels
 
-Hier wurden noch keine Beiträge für PonyBook ausgewählt. Alle veröffentlichten Beiträge findest du direkt auf [Instagram](https://www.instagram.com/oneeightpony/).
+<article class="pb-reel-card">
+<video class="pb-reel-video" controls playsinline preload="none" poster="../assets/videos/oneeightpony-redline-diva-reel.jpg" aria-label="OneEightPony – Vorstellungsvideo">
+<source src="../assets/videos/oneeightpony-redline-diva-reel.mp4" type="video/mp4">
+Dein Browser unterstützt dieses Video nicht.
+</video>
+<div class="pb-reel-copy">
+<p class="pb-reel-meta">REEL · Dezember 2026 · 30 s</p>
+<h3>1/8 Liter. 125 Kubik. Grenzenlose Abenteuer.</h3>
+<p>Das ist OneEightPony – mein Honda CB125R Custom Adventure Project aus München. Berge, Schotter, Schnee und die Freiheit, einfach loszufahren.</p>
+<p><strong>All Weather. All Roads.<br>Ride small. Dream big.</strong></p>
+<p class="pb-reel-meta">KI-Inhalte · Musik: REDLINE DIVA – KI-Musik, erstellt mit Suno (nicht kommerzielles Projekt).</p>
+<p class="pb-reel-tags">#OneEightPony #CB125R #125cc #AdventureMotorcycle #RideSmallDreamBig</p>
+<a class="pb-social-profile-link" href="https://www.instagram.com/oneeightpony/reel/DhOdB9fhgGw/">Original-Reel auf Instagram <span aria-hidden="true">↗</span></a>
+</div>
+</article>
 
 ## Weiter im PonyBook
 
