@@ -69,7 +69,7 @@ for entry in nav_entries:
             page_url = BASE
         # Check that both generated language editions load the social styling and
         # local anthem player, using the same relative audio resolution as JS.
-        expected = ("stylesheets/social.css", "stylesheets/pony-hymne-v2.css", "javascripts/pony-hymne-v3.js")
+        expected = ("stylesheets/social.css", "stylesheets/pony-hymne-v4.css", "javascripts/pony-hymne-v4.js")
         custom = []
         for name in expected:
             found = [url for url in page.styles + page.scripts if urlsplit(url).path.endswith(name)]
@@ -83,6 +83,13 @@ for entry in nav_entries:
         if "https://www.instagram.com/oneeightpony/" not in page.links:
             errors.append(f"Missing Instagram profile link on {path}")
         if entry == "index.md":
+            silent = [v for v in page.videos if "pb-hero-ride-video" in v.get("class", "").split()]
+            if len(silent) != 1 or any(k not in silent[0] for k in ("muted", "autoplay", "loop", "playsinline", "controls")):
+                errors.append(f"Expected silent loop with controls on {path}")
+            for ext in ("mp4", "jpg"):
+                asset = BASE + f"assets/videos/ponybook-hero-ride.{ext}"
+                if not any(urljoin(page_url, l) == asset for l in page.links):
+                    errors.append(f"Missing hero asset on {path}: {ext}")
             expected_social_url = BASE + ("en/" if lang == "en" else "") + "12-community/"
             if not any(urljoin(page_url, link) == expected_social_url for link in page.links):
                 errors.append(f"Missing same-language Instagram chapter link on {path}")

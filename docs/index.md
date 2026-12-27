@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-<div class="pb-hero">
+<div class="pb-hero pb-hero-with-ride">
 <div class="pb-brand">
 <img src="assets/images/oneeightpony-logo.png" alt="OneEightPony – 1/8 Logo mit Pony, Bergen und Motorrad">
 <div class="pb-hero-copy">
@@ -18,6 +18,12 @@ hide:
 </div>
 </div>
 </div>
+<figure class="pb-hero-ride">
+<video class="pb-hero-ride-video" muted autoplay loop playsinline controls preload="metadata" poster="assets/videos/ponybook-hero-ride.jpg" aria-label="OneEightPony Winterfahrt – stumme animierte Schleife">
+<source src="assets/videos/ponybook-hero-ride.mp4" type="video/mp4">
+</video>
+<figcaption>KI-animierte Fahrsequenz</figcaption>
+</figure>
 </div>
 
 <h2 class="pb-section-heading">PonyBook entdecken</h2>

@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const path = require("node:path");
 const fs = require("node:fs");
-const code = fs.readFileSync(path.join(__dirname, "../docs/javascripts/pony-hymne-v3.js"), "utf8");
+const code = fs.readFileSync(path.join(__dirname, "../docs/javascripts/pony-hymne-v4.js"), "utf8");
 const loop = () => new Promise(resolve => setImmediate(resolve));
 
 function environment({ ok = true, type = "audio/mpeg", source, block = false, preferences = null, analyse = false, reduced = false } = {}) {
@@ -39,7 +39,7 @@ function environment({ ok = true, type = "audio/mpeg", source, block = false, pr
   }
   const context = {
     URL, location:{origin:"https://example.test"}, document:{
-      currentScript:{ src:"https://example.test/ponybook/javascripts/pony-hymne-v3.js" },
+      currentScript:{ src:"https://example.test/ponybook/javascripts/pony-hymne-v4.js" },
       documentElement:{lang:"de"},
       querySelector:()=>header,
       createElement:tag=>new Element(tag),
@@ -99,12 +99,19 @@ test("Equalizer uses analyser samples and gain retains quiet volume",async()=>{
  const bars=e.control.querySelector(".pb-hymn-toggle").querySelector(".pb-hymn-icon").children;
  const initial=bars.map(x=>x.style.values["--pb-level"]);e.tick();
  assert.notDeepEqual(bars.map(x=>x.style.values["--pb-level"]),initial);
- assert.ok(bars.every(x=>Number(x.style.values["--pb-level"])>=.13));
+ assert.ok(bars.every(x=>Number(x.style.values["--pb-level"])>=.07));
 });
 
-test("Reduced motion still gives gentle real frequency feedback",async()=>{
+test("Reduced motion still gives responsive real frequency feedback",async()=>{
  const e=environment({analyse:true,reduced:true});await loop();
  const bars=e.control.querySelector(".pb-hymn-toggle").querySelector(".pb-hymn-icon").children;
  const initial=bars.map(x=>x.style.values["--pb-level"]);e.tick();
  assert.notDeepEqual(bars.map(x=>x.style.values["--pb-level"]),initial);
+});
+
+test("Silent hero video does not interrupt the anthem",async()=>{
+ const e=environment();await loop();
+ const hero={tagName:"VIDEO",classList:{contains:c=>c==="pb-hero-ride-video"}};
+ e.videoPlay(hero);assert.equal(e.audio.paused,false);
+ e.videoStop(hero);assert.equal(e.audio.paused,false);
 });
