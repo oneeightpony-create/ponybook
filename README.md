@@ -1,6 +1,8 @@
 # PonyBook – Honda CB125R JC95
 
-Privates deutschsprachiges Werkstatt-, Umbau- und Reisehandbuch von OneEightPony.
+Deutschsprachiges Werkstatt-, Umbau- und Reisehandbuch von OneEightPony.
+
+**Live-Webansicht:** [PonyBook öffnen](https://oneeightpony-create.github.io/ponybook/)
 
 **Stand:** v1.1 · 27.12.2026 · CBF125NA Modelljahr 2024 ED (Erstzulassung 2025).
 

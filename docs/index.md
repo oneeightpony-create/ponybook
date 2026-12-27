@@ -9,12 +9,12 @@ hide:
 <div>
 <div class="pb-kicker">Digitales Abenteuer-Werkstatthandbuch</div>
 
-# PonyBook
+<h1 id="ponybook">PonyBook</h1>
 
 <div class="pb-subtitle">Honda CB125R · Adventure-Projekt</div>
 <div class="pb-claim">Bauen · Fahren · Campen · Wiederholen</div>
 
-Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.
+<p>Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.</p>
 
 <div class="pb-version">Aktuelle Version <strong>v1.1</strong> · Technische Daten · 42</div>
 </div>
@@ -54,13 +54,14 @@ Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.
 <div class="pb-panel">
 <h3>Technische Grundlagen eingearbeitet</h3>
 
-- Kauf und Ausgangszustand
-- technische Daten und Service
-- Zubehör und Umbauten
-- Reisen, Camping und Touren
-- Kosten, Teile und Erfahrungen
-
-[Zur Chronik](09-chronik/index.md)
+<ul>
+<li>Kauf und Ausgangszustand</li>
+<li>Technische Daten und Service</li>
+<li>Zubehör und Umbauten</li>
+<li>Reisen, Camping und Touren</li>
+<li>Kosten, Teile und Erfahrungen</li>
+</ul>
+<p><a href="09-chronik/">Zur Chronik</a></p>
 </div>
 
 <div class="pb-panel">
@@ -79,13 +80,10 @@ Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.
 <div class="pb-panel">
 <h3>Aktuelle Version</h3>
 
-## v1.1 – Technische Daten
-
-Werkstattdaten, Drehmomente, Fahrzeugtechnik und Recherche zu Showa, Bordnetz und OBD2 verfügbar. Offene Werte sind gekennzeichnet.
-
-[Quellen und Recherche](11-quellen/index.md)
-
-**42:** Die Antwort ist unterwegs.
+<h2>v1.1 – Technische Daten</h2>
+<p>Werkstattdaten, Drehmomente, Fahrzeugtechnik und Recherche zu Showa, Bordnetz und OBD2 verfügbar. Offene Werte sind gekennzeichnet.</p>
+<p><a href="11-quellen/">Quellen und Recherche</a></p>
+<p><strong>42:</strong> Die Antwort ist unterwegs.</p>
 </div>
 
 </div>
