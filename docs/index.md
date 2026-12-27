@@ -5,88 +5,43 @@ hide:
 
 <div class="pb-hero">
 <div class="pb-brand">
-<img src="assets/images/ponybook-logo.svg" alt="PonyBook 42 Logo">
-<div>
-<div class="pb-kicker">Digitales Abenteuer-Werkstatthandbuch</div>
-
+<img src="assets/images/oneeightpony-logo.png" alt="OneEightPony – 1/8 Logo mit Pony, Bergen und Motorrad">
+<div class="pb-hero-copy">
+<div class="pb-kicker">ONE EIGHT PONY</div>
 <h1 id="ponybook">PonyBook</h1>
-
 <div class="pb-subtitle">Honda CB125R · Adventure-Projekt</div>
-<div class="pb-claim">Bauen · Fahren · Campen · Wiederholen</div>
-
-<p>Das digitale Werkstatt-, Umbau- und Reisehandbuch meiner Honda CB125R JC95.</p>
-
-<div class="pb-version">Aktuelle Version <strong>v1.1</strong> · Technische Daten · 42</div>
+<p>Digitales Werkstatt-, Umbau- und Reisehandbuch. Bauen · Fahren · Campen · Wiederholen.</p>
+<div class="pb-version">v1.1 · Technische Daten</div>
 </div>
 </div>
 </div>
 
-<div class="pb-grid">
+<h2 class="pb-section-heading">PonyBook entdecken</h2>
 
-<a class="pb-card" href="01-motorrad/"><div class="pb-card__icon">🏍️</div><h3>Motorrad</h3><p>Technische Daten, Ausgangszustand und Servicehistorie.</p></a>
-
-<a class="pb-card" href="02-werkstatt/"><div class="pb-card__icon">🔧</div><h3>Werkstatt</h3><p>Drehmomente, Wartung, Werkzeuge und Anleitungen.</p></a>
-
-<a class="pb-card" href="03-umbauten/"><div class="pb-card__icon">🛠️</div><h3>Umbauten</h3><p>Lenker, Reifen, Schutz, Gepäck, Elektrik und mehr.</p></a>
-
-<a class="pb-card" href="04-teile/"><div class="pb-card__icon">📦</div><h3>Teile</h3><p>Teileliste, Hersteller, Artikelnummern und Wunschliste.</p></a>
-
-<a class="pb-card" href="05-kosten/"><div class="pb-card__icon">€</div><h3>Kosten</h3><p>Käufe, Budgets und Gesamtübersicht.</p></a>
-
-<a class="pb-card" href="06-reisen/"><div class="pb-card__icon">🏕️</div><h3>Reisen</h3><p>Camping, Touren, TET, ACT und Packlisten.</p></a>
-
+<div class="pb-chapter-grid">
+<a class="pb-chapter-card" href="01-motorrad/"><span class="pb-card-title">Motorrad</span><span class="pb-card-description">Technische Fahrzeugdaten, Ausgangszustand und Service.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="02-werkstatt/"><span class="pb-card-title">Werkstatt</span><span class="pb-card-description">Drehmomente, Wartung, Bremse, ABS und Diagnose.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="03-umbauten/"><span class="pb-card-title">Umbauten</span><span class="pb-card-description">Fahrwerk, Elektrik, Schutz, Reifen und Pony OS.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="04-teile/"><span class="pb-card-title">Teile</span><span class="pb-card-description">Teilenummern, Hersteller und Wunschliste.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="06-reisen/"><span class="pb-card-title">Reisen</span><span class="pb-card-description">Touren, Camping und Packlisten.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="11-quellen/"><span class="pb-card-title">Quellen &amp; Recherche</span><span class="pb-card-description">Sieben eingearbeitete Honda-Arbeitsnotizen.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
 </div>
 
-<div class="pb-section-title">Projektstatus</div>
+<h2 class="pb-section-heading">Pony im Serienzustand</h2>
 
-<div class="pb-stats">
-<div class="pb-stat"><strong>10.000+</strong><span>Kilometer</span></div>
-<div class="pb-stat"><strong>JC95</strong><span>Modelljahr 2024 ED</span></div>
-<div class="pb-stat"><strong>7</strong><span>eingearbeitete MAPS-Rechercheberichte</span></div>
-<div class="pb-stat"><strong>1</strong><span>zentrale Drehmomenttabelle</span></div>
-<div class="pb-stat"><strong>3</strong><span>Touren / Abenteuer</span></div>
-<div class="pb-stat"><strong>62K98500</strong><span>Honda-Handbuch-ID</span></div>
-<div class="pb-stat"><strong>v1.1</strong><span>Technische Daten</span></div>
+<div class="pb-metrics">
+<div class="pb-metric"><strong>125 cm³</strong><span>Hubraum</span></div>
+<div class="pb-metric"><strong>15 PS</strong><span>Nennleistung</span></div>
+<div class="pb-metric"><strong>130 kg</strong><span>Fahrfertige Masse</span></div>
+<div class="pb-metric"><strong>JC95</strong><span>Modelljahr 2024 ED</span></div>
 </div>
 
-<div class="pb-panels">
+<h2 class="pb-section-heading">Schneller Einstieg</h2>
 
-<div class="pb-panel">
-<h3>Technische Grundlagen eingearbeitet</h3>
-
-<ul>
-<li>Kauf und Ausgangszustand</li>
-<li>Technische Daten und Service</li>
-<li>Zubehör und Umbauten</li>
-<li>Reisen, Camping und Touren</li>
-<li>Kosten, Teile und Erfahrungen</li>
-</ul>
-<p><a href="09-chronik/">Zur Chronik</a></p>
+<div class="pb-chapter-grid">
+<a class="pb-chapter-card" href="02-werkstatt/drehmomente/"><span class="pb-card-title">Drehmomenttabelle</span><span class="pb-card-description">Zentrale Werkstattreferenz für die Serien-JC95.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="01-motorrad/technische-daten/"><span class="pb-card-title">Fahrzeugdaten</span><span class="pb-card-description">Serienwerte auf einen Blick.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="changelog/"><span class="pb-card-title">Änderungsverlauf</span><span class="pb-card-description">Was sich in PonyBook geändert hat.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
 </div>
 
-<div class="pb-panel">
-<h3>Projektstand: technische Grundlagen</h3>
-
-<div class="pb-checks">
-<div class="done">Git & GitHub</div>
-<div class="done">MkDocs</div>
-<div class="done">Branding</div>
-<div class="done">Struktur</div>
-<div class="done">Erste technische Daten und Quellen</div>
-<div class="open">Langzeiterfahrung</div>
-</div>
-</div>
-
-<div class="pb-panel">
-<h3>Aktuelle Version</h3>
-
-<h2>v1.1 – Technische Daten</h2>
-<p>Werkstattdaten, Drehmomente, Fahrzeugtechnik und Recherche zu Showa, Bordnetz und OBD2 verfügbar. Offene Werte sind gekennzeichnet.</p>
-<p><a href="11-quellen/">Quellen und Recherche</a></p>
-<p><strong>42:</strong> Die Antwort ist unterwegs.</p>
-</div>
-
-</div>
-
-!!! quote "Leitgedanke"
-    Nicht das größte Motorrad. Sondern möglichst viel Abenteuer mit möglichst wenig Motorrad.
+> Nicht das größte Motorrad. Sondern möglichst viel Abenteuer mit möglichst wenig Motorrad.

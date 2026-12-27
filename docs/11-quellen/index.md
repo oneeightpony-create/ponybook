@@ -1,6 +1,18 @@
 # Quellen, Nachweise und offene Punkte
 
-PonyBook ist ein privates, deutschsprachiges Arbeits- und Projekthandbuch. Die hier zusammengeführten Notizen sind keine vollständige Hersteller-Reparaturanleitung. Die Honda MAPS-Originaldaten wurden laut Projektberichten am 27.12.2026 eingesehen; in diesem Import wurden die gespeicherten Berichte gelesen und gegeneinander abgeglichen, nicht der kostenpflichtige MAPS-Zugang erneut geöffnet.
+PonyBook ist ein öffentliches, deutschsprachiges Arbeits- und Projekthandbuch. Die hier zusammengeführten Notizen sind keine vollständige Hersteller-Reparaturanleitung. Die Honda MAPS-Originaldaten wurden laut Projektberichten am 27.12.2026 eingesehen; in diesem Import wurden die gespeicherten Berichte gelesen und gegeneinander abgeglichen, nicht der kostenpflichtige MAPS-Zugang erneut geöffnet.
+
+<h2 class="pb-section-heading">Rechercheberichte</h2>
+
+<div class="pb-chapter-grid">
+<a class="pb-chapter-card" href="maps-praxistest/"><span class="pb-card-title">MAPS-Praxistest</span><span class="pb-card-description">Zugang, Handbuchstruktur und Recherchegrenzen.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="werkstatt-elektrik/"><span class="pb-card-title">Werkstatt &amp; Elektrik</span><span class="pb-card-description">Fahrwerk, Bordnetz und Diagnosedaten.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="showa-detailvergleich/"><span class="pb-card-title">Showa Detailvergleich</span><span class="pb-card-description">Originalgabel und Vergleichsdaten.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="schaltplan-sonden/"><span class="pb-card-title">Schaltplan &amp; Sonden</span><span class="pb-card-description">Schaltplanbefunde und Sensorkreise.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="zubehoeranschluss/"><span class="pb-card-title">Zubehöranschluss</span><span class="pb-card-description">Anschluss- und Leitungsrecherche.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="maris-vorrecherche/"><span class="pb-card-title">MaRIS Vorrecherche</span><span class="pb-card-description">Vorbereitete Gabel- und Werkstattrecherche.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+<a class="pb-chapter-card" href="maps-rechercheplan/"><span class="pb-card-title">Rechercheplan</span><span class="pb-card-description">Weiterführende Fragen und Prüfungen.</span><span class="pb-card-link">Öffnen <span aria-hidden="true">→</span></span></a>
+</div>
 
 ## Maßgebliches Fahrzeug
 
