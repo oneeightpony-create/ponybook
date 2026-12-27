@@ -1,6 +1,7 @@
 """Check both languages and local links in the built PonyBook."""
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path("site")
@@ -28,9 +29,12 @@ def read_page(path):
 
 errors = []
 checked = 0
-for original in DOCS.rglob("*.md"):
-    if original.name.endswith(".en.md"):
-        continue
+nav = Path("mkdocs.yml").read_text(encoding="utf-8").split("\nnav:\n", 1)[1].split("\nplugins:\n", 1)[0]
+nav_entries = re.findall(r"^\s*-\s+[^:\n]+:\s+([\w/-]+\.md)\s*$", nav, re.MULTILINE)
+if not nav_entries:
+    raise SystemExit("No navigation entries detected in mkdocs.yml")
+for entry in nav_entries:
+    original = DOCS / entry
     english = original.with_name(original.stem + ".en.md")
     if not english.exists():
         errors.append(f"Missing EN file: {english}")
