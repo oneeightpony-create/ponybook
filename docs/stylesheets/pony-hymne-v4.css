@@ -1,0 +1,23 @@
+/* Dezenter Audio-Player mit Echtzeit-Frequenzanzeige in der vorhandenen Kopfzeile. */
+.pb-hymn { display:flex; align-items:center; gap:.3rem; padding:0 .25rem; flex:none; }
+.pb-hymn-toggle { color:inherit; border:0; border-radius:.2rem; background:transparent; padding:.35rem .4rem; display:flex; align-items:center; gap:.35rem; min-height:2rem; font-size:.66rem; cursor:pointer; white-space:nowrap; }
+.pb-hymn-toggle:hover,.pb-hymn-toggle:focus-visible { background:rgba(255,255,255,.13); }
+.pb-hymn-toggle[aria-pressed="true"] { color:#ff8b38; }
+.pb-hymn-icon { display:inline-flex; align-items:flex-end; justify-content:center; gap:2px; width:1.38rem; height:1.2rem; flex:none; }
+.pb-hymn-bar { display:block; height:100%; width:4px; border-radius:2px; background:currentColor; transform:scaleY(var(--pb-level,.4)); transform-origin:50% 100%; }
+.pb-hymn-toggle[data-state="paused"] .pb-hymn-icon { opacity:.58; }
+.pb-hymn-toggle[data-state="ready"] .pb-hymn-icon { color:#ffb16b; }
+.pb-hymn-toggle[data-state="playing"] .pb-hymn-icon { color:#ff8b38; }
+@media (prefers-reduced-motion:reduce) { .pb-hymn-bar { transition:none; } }
+.pb-hymn-volume { width:3rem; height:1.4rem; accent-color:#f77619; cursor:pointer; }
+.pb-hymn-toggle:focus-visible,.pb-hymn-volume:focus-visible { outline:2px solid #ff8b38; outline-offset:2px; }
+.pb-hymn-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+@media screen and (max-width:76.1875em) {
+  .pb-hymn { gap:0; }
+  .pb-hymn-text { display:none; }
+  .pb-hymn-volume { width:2.5rem; }
+}
+@media screen and (max-width:24em) {
+  .pb-hymn-volume { width:1.8rem; }
+  .pb-hymn-toggle { padding:.35rem .2rem; }
+}
