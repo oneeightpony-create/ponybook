@@ -33,10 +33,10 @@ theme:
 extra_css:
   - stylesheets/extra.css
   - stylesheets/social.css
-  - stylesheets/pony-hymne.css
+  - stylesheets/pony-hymne-v2.css
 
 extra_javascript:
-  - javascripts/pony-hymne.js
+  - javascripts/pony-hymne-v2.js
 
 nav:
   - Start: index.md

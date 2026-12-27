@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const path = require("node:path");
 const fs = require("node:fs");
-const code = fs.readFileSync(path.join(__dirname, "../docs/javascripts/pony-hymne.js"), "utf8");
+const code = fs.readFileSync(path.join(__dirname, "../docs/javascripts/pony-hymne-v2.js"), "utf8");
 const loop = () => new Promise(resolve => setImmediate(resolve));
 
 function environment({ ok = true, type = "audio/mpeg", source, block = false, preferences = null, analyse = false } = {}) {
@@ -39,7 +39,7 @@ function environment({ ok = true, type = "audio/mpeg", source, block = false, pr
   }
   const context = {
     URL, location:{origin:"https://example.test"}, document:{
-      currentScript:{ src:"https://example.test/ponybook/javascripts/pony-hymne.js" },
+      currentScript:{ src:"https://example.test/ponybook/javascripts/pony-hymne-v2.js" },
       documentElement:{lang:"de"},
       querySelector:()=>header,
       createElement:tag=>new Element(tag),
