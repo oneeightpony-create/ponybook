@@ -86,6 +86,85 @@ nav:
       - Rechercheplan: 11-quellen/maps-rechercheplan.md
   - Änderungsverlauf: changelog.md
 
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: de
+          name: Deutsch
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: Digital workshop, modification and travel handbook for the Honda CB125R JC95
+          copyright: "© 2026 PonyBook · Build · Ride · Camp · v1.1 Technical data"
+          nav_translations:
+            "Start": "Home"
+            "Motorrad": "Motorcycle"
+            "Übersicht": "Overview"
+            "Technische Daten": "Technical data"
+            "Ausgangszustand": "Original condition"
+            "Servicehistorie": "Service history"
+            "Werkstatt": "Workshop"
+            "Drehmomente": "Torque settings"
+            "Wartung": "Maintenance"
+            "Bremse und ABS": "Brakes and ABS"
+            "Abgasregelung": "Emissions control"
+            "Werkzeuge": "Tools"
+            "Umbauten": "Modifications"
+            "Lenker": "Handlebar"
+            "Reifen": "Tyres"
+            "Fahrwerk": "Suspension"
+            "Schutz": "Protection"
+            "Gepäck": "Luggage"
+            "Elektrik": "Electrical systems"
+            "Navigation und OBD": "Navigation and OBD"
+            "Teile": "Parts"
+            "Teileliste": "Parts list"
+            "Hersteller": "Manufacturers"
+            "Wunschliste": "Wish list"
+            "Kosten": "Costs"
+            "Käufe": "Purchases"
+            "Budget": "Budget"
+            "Reisen": "Travel"
+            "Camping": "Camping"
+            "Touren": "Tours"
+            "TET und ACT": "TET and ACT"
+            "Packlisten": "Packing lists"
+            "Galerie": "Gallery"
+            "Downloads": "Downloads"
+            "Chronik": "Timeline"
+            "Über PonyBook": "About PonyBook"
+            "Quellen und Recherche": "Sources and research"
+            "Quellenübersicht": "Sources overview"
+            "MAPS-Praxistest": "MAPS practical test"
+            "Werkstatt und Elektrik": "Workshop and electrical systems"
+            "Showa Detailvergleich": "Showa detailed comparison"
+            "Schaltplan und Sonden": "Wiring diagram and sensors"
+            "Zubehöranschluss": "Accessory connector"
+            "MaRIS Vorrecherche": "MaRIS preliminary research"
+            "Rechercheplan": "Research plan"
+            "Änderungsverlauf": "Changelog"
+          theme:
+            palette:
+              - scheme: default
+                primary: black
+                accent: deep orange
+                toggle:
+                  icon: material/weather-night
+                  name: Switch to dark mode
+              - scheme: slate
+                primary: black
+                accent: deep orange
+                toggle:
+                  icon: material/weather-sunny
+                  name: Switch to light mode
+
 markdown_extensions:
   - admonition
   - attr_list
