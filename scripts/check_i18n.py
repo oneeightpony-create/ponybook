@@ -69,7 +69,7 @@ for entry in nav_entries:
             page_url = BASE
         # Check that both generated language editions load the social styling and
         # local anthem player, using the same relative audio resolution as JS.
-        expected = ("stylesheets/social.css", "stylesheets/pony-hymne-v4.css", "javascripts/pony-hymne-v4.js")
+        expected = ("stylesheets/social.css", "stylesheets/pony-hymne-v5.css", "javascripts/pony-hymne-v5.js")
         custom = []
         for name in expected:
             found = [url for url in page.styles + page.scripts if urlsplit(url).path.endswith(name)]
@@ -87,7 +87,7 @@ for entry in nav_entries:
             if len(silent) != 1 or any(k not in silent[0] for k in ("muted", "autoplay", "loop", "playsinline", "controls")):
                 errors.append(f"Expected silent loop with controls on {path}")
             for ext in ("mp4", "jpg"):
-                asset = BASE + f"assets/videos/ponybook-hero-ride.{ext}"
+                asset = BASE + ("assets/videos/ponybook-hero-ride-v2.mp4" if ext == "mp4" else "assets/videos/ponybook-hero-ride.jpg")
                 if not any(urljoin(page_url, l) == asset for l in page.links):
                     errors.append(f"Missing hero asset on {path}: {ext}")
             expected_social_url = BASE + ("en/" if lang == "en" else "") + "12-community/"

@@ -20,7 +20,7 @@ hide:
 </div>
 <figure class="pb-hero-ride">
 <video class="pb-hero-ride-video" muted autoplay loop playsinline controls preload="metadata" poster="../assets/videos/ponybook-hero-ride.jpg" aria-label="OneEightPony winter ride – silent animated loop">
-<source src="../assets/videos/ponybook-hero-ride.mp4" type="video/mp4">
+<source src="../assets/videos/ponybook-hero-ride-v2.mp4" type="video/mp4">
 </video>
 <figcaption>AI-animated ride sequence</figcaption>
 </figure>

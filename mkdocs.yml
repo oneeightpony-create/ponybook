@@ -33,11 +33,11 @@ theme:
 extra_css:
   - stylesheets/extra.css
   - stylesheets/social.css
-  - stylesheets/pony-hymne-v4.css
+  - stylesheets/pony-hymne-v5.css
   - stylesheets/hero-ride.css
 
 extra_javascript:
-  - javascripts/pony-hymne-v4.js
+  - javascripts/pony-hymne-v5.js
 
 nav:
   - Start: index.md
