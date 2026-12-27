@@ -13,6 +13,8 @@ class Page(HTMLParser):
         super().__init__()
         self.lang = None
         self.links = []
+        self.scripts = []
+        self.styles = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "html":
@@ -21,6 +23,10 @@ class Page(HTMLParser):
             self.links.append(attrs["href"])
         if tag == "img" and attrs.get("src"):
             self.links.append(attrs["src"])
+        if tag == "script" and attrs.get("src"):
+            self.scripts.append(attrs["src"])
+        if tag == "link" and attrs.get("href") and attrs.get("rel") == "stylesheet":
+            self.styles.append(attrs["href"])
 
 def read_page(path):
     parser = Page()
@@ -52,7 +58,26 @@ for entry in nav_entries:
         page_url = BASE + path.relative_to(ROOT).parent.as_posix().strip(".") + "/"
         if path.parent == ROOT:
             page_url = BASE
-        for link in page.links:
+        # Check that both generated language editions load the social styling and
+        # local opt-in player, using the same relative audio resolution as JS.
+        expected = ("stylesheets/social.css", "stylesheets/pony-hymne.css", "javascripts/pony-hymne.js")
+        custom = []
+        for name in expected:
+            found = [url for url in page.styles + page.scripts if urlsplit(url).path.endswith(name)]
+            if not found:
+                errors.append(f"Missing custom asset on {path}: {name}")
+            else:
+                custom.extend(found)
+                if name.endswith(".js"):
+                    audio_url = urljoin(urljoin(page_url, found[0]), "../assets/audio/oneeightpony-hymne.mp3")
+                    custom.append(audio_url)
+        if "https://www.instagram.com/oneeightpony/" not in page.links:
+            errors.append(f"Missing Instagram profile link on {path}")
+        if entry == "index.md":
+            expected_social_url = BASE + ("en/" if lang == "en" else "") + "12-community/"
+            if not any(urljoin(page_url, link) == expected_social_url for link in page.links):
+                errors.append(f"Missing same-language Instagram chapter link on {path}")
+        for link in page.links + custom:
             target = urlsplit(urljoin(page_url, link))
             if target.hostname != "oneeightpony-create.github.io":
                 continue

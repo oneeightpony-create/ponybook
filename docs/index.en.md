@@ -12,6 +12,10 @@ hide:
 <div class="pb-subtitle">Honda CB125R · Adventure project</div>
 <p>Digital workshop, modification and travel handbook. Build · Ride · Camp · Repeat.</p>
 <div class="pb-version">v1.1 · Technical data</div>
+<div class="pb-social-actions">
+<a class="pb-social-link" href="12-community/">Instagram &amp; adventures <span aria-hidden="true">→</span></a>
+<a class="pb-social-link" href="https://www.instagram.com/oneeightpony/">@oneeightpony on Instagram <span aria-hidden="true">↗</span></a>
+</div>
 </div>
 </div>
 </div>

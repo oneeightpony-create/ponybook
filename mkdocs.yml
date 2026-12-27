@@ -32,6 +32,11 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/social.css
+  - stylesheets/pony-hymne.css
+
+extra_javascript:
+  - javascripts/pony-hymne.js
 
 nav:
   - Start: index.md
@@ -72,6 +77,7 @@ nav:
       - TET und ACT: 06-reisen/tet-act.md
       - Packlisten: 06-reisen/packlisten.md
   - Galerie: 07-galerie/index.md
+  - "Instagram & Abenteuer": 12-community/index.md
   - Downloads: 08-downloads/index.md
   - Chronik: 09-chronik/index.md
   - Über PonyBook: 10-ueber/index.md
@@ -137,6 +143,7 @@ plugins:
             "TET und ACT": "TET and ACT"
             "Packlisten": "Packing lists"
             "Galerie": "Gallery"
+            "Instagram & Abenteuer": "Instagram & adventures"
             "Downloads": "Downloads"
             "Chronik": "Timeline"
             "Über PonyBook": "About PonyBook"
@@ -185,3 +192,4 @@ extra:
       link: https://github.com/oneeightpony-create/ponybook
     - icon: fontawesome/brands/instagram
       link: https://www.instagram.com/oneeightpony/
+      name: Instagram @oneeightpony
