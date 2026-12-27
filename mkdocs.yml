@@ -2,7 +2,7 @@ site_name: PonyBook
 site_url: https://oneeightpony-create.github.io/ponybook/
 site_description: Digitales Werkstatt-, Umbau- und Reisehandbuch der Honda CB125R JC95
 site_author: Martin Buchner
-copyright: "© 2026 PonyBook · Bauen · Fahren · Campen · v1.1 Technische Daten"
+copyright: "© 2026 PonyBook · Bauen · Fahren · Campen · v1.2 Deutsch & Englisch"
 
 theme:
   name: material
@@ -32,6 +32,11 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/social.css
+  - stylesheets/pony-hymne.css
+
+extra_javascript:
+  - javascripts/pony-hymne.js
 
 nav:
   - Start: index.md
@@ -72,6 +77,7 @@ nav:
       - TET und ACT: 06-reisen/tet-act.md
       - Packlisten: 06-reisen/packlisten.md
   - Galerie: 07-galerie/index.md
+  - "Instagram & Abenteuer": 12-community/index.md
   - Downloads: 08-downloads/index.md
   - Chronik: 09-chronik/index.md
   - Über PonyBook: 10-ueber/index.md
@@ -85,6 +91,86 @@ nav:
       - MaRIS Vorrecherche: 11-quellen/maris-vorrecherche.md
       - Rechercheplan: 11-quellen/maps-rechercheplan.md
   - Änderungsverlauf: changelog.md
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: de
+          name: Deutsch
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: Digital workshop, modification and travel handbook for the Honda CB125R JC95
+          copyright: "© 2026 PonyBook · Build · Ride · Camp · v1.2 German & English"
+          nav_translations:
+            "Start": "Home"
+            "Motorrad": "Motorcycle"
+            "Übersicht": "Overview"
+            "Technische Daten": "Technical data"
+            "Ausgangszustand": "Original condition"
+            "Servicehistorie": "Service history"
+            "Werkstatt": "Workshop"
+            "Drehmomente": "Torque settings"
+            "Wartung": "Maintenance"
+            "Bremse und ABS": "Brakes and ABS"
+            "Abgasregelung": "Emissions control"
+            "Werkzeuge": "Tools"
+            "Umbauten": "Modifications"
+            "Lenker": "Handlebar"
+            "Reifen": "Tyres"
+            "Fahrwerk": "Suspension"
+            "Schutz": "Protection"
+            "Gepäck": "Luggage"
+            "Elektrik": "Electrical systems"
+            "Navigation und OBD": "Navigation and OBD"
+            "Teile": "Parts"
+            "Teileliste": "Parts list"
+            "Hersteller": "Manufacturers"
+            "Wunschliste": "Wish list"
+            "Kosten": "Costs"
+            "Käufe": "Purchases"
+            "Budget": "Budget"
+            "Reisen": "Travel"
+            "Camping": "Camping"
+            "Touren": "Tours"
+            "TET und ACT": "TET and ACT"
+            "Packlisten": "Packing lists"
+            "Galerie": "Gallery"
+            "Instagram & Abenteuer": "Instagram & adventures"
+            "Downloads": "Downloads"
+            "Chronik": "Timeline"
+            "Über PonyBook": "About PonyBook"
+            "Quellen und Recherche": "Sources and research"
+            "Quellenübersicht": "Sources overview"
+            "MAPS-Praxistest": "MAPS practical test"
+            "Werkstatt und Elektrik": "Workshop and electrical systems"
+            "Showa Detailvergleich": "Showa detailed comparison"
+            "Schaltplan und Sonden": "Wiring diagram and sensors"
+            "Zubehöranschluss": "Accessory connector"
+            "MaRIS Vorrecherche": "MaRIS preliminary research"
+            "Rechercheplan": "Research plan"
+            "Änderungsverlauf": "Changelog"
+          theme:
+            palette:
+              - scheme: default
+                primary: black
+                accent: deep orange
+                toggle:
+                  icon: material/weather-night
+                  name: Switch to dark mode
+              - scheme: slate
+                primary: black
+                accent: deep orange
+                toggle:
+                  icon: material/weather-sunny
+                  name: Switch to light mode
 
 markdown_extensions:
   - admonition
@@ -106,3 +192,4 @@ extra:
       link: https://github.com/oneeightpony-create/ponybook
     - icon: fontawesome/brands/instagram
       link: https://www.instagram.com/oneeightpony/
+      name: Instagram @oneeightpony

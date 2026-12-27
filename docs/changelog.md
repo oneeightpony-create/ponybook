@@ -1,5 +1,15 @@
 # Änderungsverlauf
 
+## v1.2 – OneEightPony zweisprachig
+
+**27. Dezember 2026**
+
+- Alle 45 Navigationsseiten auf Deutsch und Englisch, einschließlich der sieben Honda-MAPS/MaRIS-Rechercheberichte.
+- Sprachumschalter auf jeder Seite, bisherige deutsche Adressen unverändert.
+- Eigenes Kapitel „Instagram & Abenteuer“ und direkte Profilverlinkung.
+- Freiwillig aktivierbare OneEightPony-Hymne; bei Seitenwechsel kann die Wiedergabe an der gespeicherten Position fortgesetzt werden.
+- Gemeinsamer Build- und Linktest für beide Sprachfassungen sowie Audio-Funktionstests.
+
 ## v1.1 – Technische Grundlagen aus der Honda-Library
 
 **27. Dezember 2026**
