@@ -11,6 +11,7 @@ hide:
 <h1 id="ponybook">PonyBook</h1>
 <div class="pb-subtitle">Honda CB125R · Adventure-Projekt</div>
 <p>Digitales Werkstatt-, Umbau- und Reisehandbuch. Bauen · Fahren · Campen · Wiederholen.</p>
+<p><strong>Small bike. Small budget. Big adventures.</strong><br>Erfindergeist, Eigenbau und Gebrauchtteile – möglichst viel Abenteuer mit wenig Motorrad.</p>
 <div class="pb-version">v1.2 · Deutsch &amp; Englisch</div>
 <div class="pb-social-actions">
 <a class="pb-social-link" href="12-community/">Instagram &amp; Abenteuer <span aria-hidden="true">→</span></a>
