@@ -27,6 +27,11 @@ hide:
 </figure>
 </div>
 
+<figure style="margin: 1.2rem 0 1.5rem; width: 100%; max-width: none;">
+<img src="../assets/images/oneeightpony-neujahr-cover.webp" alt="A road-worn white CB125R without luggage in front of snowy mountains — Small bike. Small budget. Big adventures." width="1600" height="592" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;">
+<figcaption style="font-size:.72rem;opacity:.8;text-align:center;margin-top:.4rem;">AI visualization based on our New Year video.</figcaption>
+</figure>
+
 <h2 class="pb-section-heading">Explore PonyBook</h2>
 
 <div class="pb-chapter-grid">
