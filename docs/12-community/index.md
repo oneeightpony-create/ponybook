@@ -19,6 +19,17 @@ hide:
 </div>
 </div>
 
+## Mitmachen: kleine Motorräder, große Abenteuer
+
+2027 startet Pony mit den Vorbereitungen fürs Elefantentreffen. Im Mittelpunkt stehen kompakte Gepäcklösungen, Winterausrüstung und bezahlbare, praktische Verbesserungen an der Honda CB125R (JC95).
+
+Fährst du selbst eine 125er oder ein kleines Adventure-Bike? Wir freuen uns über Erfahrungen zu Touren, Camping und Werkstattprojekten – auch aus anderen Ländern. Teile deine Tipps gern in den Kommentaren unserer offiziellen Projektkanäle.
+
+- [Neujahrsgruß auf Instagram](https://www.instagram.com/oneeightpony/reel/DhnbcUmB2Xo/) – KI-animierte Winterfahrt.
+- [Facebook: ONEEIGHTPONY](https://www.facebook.com/oneeightpony) – Austausch mit der Motorrad-Community.
+- [YouTube: Willkommen bei ONEEIGHTPONY](https://www.youtube.com/post/UgkxNrKZAatt5X-R6F-pk3A4AEPxI34reDwA) – welche Themen interessieren euch?
+- [Camping und Packlisten](../06-reisen/packlisten.md) – Projektwissen zum Nachlesen.
+
 ## Beiträge & Reels
 
 <article class="pb-reel-card">
