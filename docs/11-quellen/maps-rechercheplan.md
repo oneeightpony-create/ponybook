@@ -6,7 +6,7 @@
 Stand 27.12.2026 · CB125R JC95 („Pony“) · Modelljahr 2024, ED · interne Werkstattplanung
 
 ## Ziel und Grenzen
-Die nächste Stunde beginnt erst mit einer ausdrücklich von Martin genehmigten, tatsächlich aktiven Freischaltung. Keine Buchung oder Verlängerung ohne Freigabe. Die Liste dient zur schnellen Ermittlung technischer Fakten, eigenen Werkstattnotizen und Quellenverweisen; kein automatisiertes Kopieren kompletter Werkstatthandbücher oder systematischer Download von Honda-Inhalten. Einzelne für unmittelbare Werkstattarbeit benötigte Ausdrucke nur im Rahmen der geltenden Rechte. Bei Sperre, Ablauf oder unbekannter Berechtigung abbrechen. Keine erneute Untersuchung bereits verifizierter Punkte, außer bei Widerspruch oder Modelljahrabweichung.
+Die nächste Stunde beginnt erst mit einer ausdrücklich vom Projektverantwortlichen genehmigten, tatsächlich aktiven Freischaltung. Keine Buchung oder Verlängerung ohne Freigabe. Die Liste dient zur schnellen Ermittlung technischer Fakten, eigenen Werkstattnotizen und Quellenverweisen; kein automatisiertes Kopieren kompletter Werkstatthandbücher oder systematischer Download von Honda-Inhalten. Einzelne für unmittelbare Werkstattarbeit benötigte Ausdrucke nur im Rahmen der geltenden Rechte. Bei Sperre, Ablauf oder unbekannter Berechtigung abbrechen. Keine erneute Untersuchung bereits verifizierter Punkte, außer bei Widerspruch oder Modelljahrabweichung.
 
 ## 1. Startbereit – Suchdaten und Navigation
 
@@ -23,7 +23,7 @@ Die nächste Stunde beginnt erst mit einer ausdrücklich von Martin genehmigten,
 | CB500 Hornet | CB500FA | 2024 | 62MLR000 |
 | CRF300L | CRF300LA | 2025 | 62K1T000 |
 
-Pony FIN: im bisherigen Projekt bekannt, für die Modellklärung reicht CBF125NA 2024 ED. Erstzulassung 2025 nicht mit Modelljahr verwechseln. MAPS > Content Search > Modellcode aus Vorschlagsliste wählen > Jahr > Search > Service Manual > HTML. Bei einem Modellwechsel Suchkriterien zurücksetzen. Gemeinsame Handbücher einmal öffnen und dort die Varianten unterscheiden. Für CB300R 2024 war zuvor nur PDI gelistet; Jahr 2022 ist verifiziert. PDF-Schaltplan Pony 240424141110800 (lokal bei Martin als CTFE60.pdf geöffnet). Nicht dieselben Kapitel in mehreren Modellreihen doppelt recherchieren.
+Pony FIN: im bisherigen Projekt bekannt, für die Modellklärung reicht CBF125NA 2024 ED. Erstzulassung 2025 nicht mit Modelljahr verwechseln. MAPS > Content Search > Modellcode aus Vorschlagsliste wählen > Jahr > Search > Service Manual > HTML. Bei einem Modellwechsel Suchkriterien zurücksetzen. Gemeinsame Handbücher einmal öffnen und dort die Varianten unterscheiden. Für CB300R 2024 war zuvor nur PDI gelistet; Jahr 2022 ist verifiziert. PDF-Schaltplan Pony 240424141110800 (lokal im Projekt als CTFE60.pdf geöffnet). Nicht dieselben Kapitel in mehreren Modellreihen doppelt recherchieren.
 
 Vor Start (ohne laufenden Tarif): vorhandene Nachweise und Arbeitsblatt bereitlegen, Nutzer soll das vorhandene PDF bereitstellen, sofern rechtmäßig nutzbar. Zugangsdauer und Budget bestätigen, Browser offen, keine Passwörter oder Zahlungsdaten im Bericht. Wenn WebEPC nicht lädt, höchstens kurz den regulären Einstieg prüfen, dann verschieben; keine technischen Umgehungen. Ablaufzeit notieren (Zeitzone beachten). 
 
