@@ -6,7 +6,7 @@
 As of 27.12.2026 · CB125R JC95 (“Pony”) · model year 2024, ED · internal workshop planning
 
 ## Objective and limits
-The next hour begins only once actual active access explicitly approved by Martin has been activated. No booking or extension without approval. The list is for rapidly determining technical facts, own workshop notes and source references; no automated copying of complete workshop manuals or systematic downloading of Honda content. Individual printouts needed for immediate workshop work only in the context of applicable rights. Stop if blocked, expired or authorisation is unknown. Do not re-examine previously verified points except if there is a contradiction or model-year divergence.
+The next hour begins only once actual active access explicitly approved by the project owner has been activated. No booking or extension without approval. The list is for rapidly determining technical facts, own workshop notes and source references; no automated copying of complete workshop manuals or systematic downloading of Honda content. Individual printouts needed for immediate workshop work only in the context of applicable rights. Stop if blocked, expired or authorisation is unknown. Do not re-examine previously verified points except if there is a contradiction or model-year divergence.
 
 ## 1. Ready to start – search data and navigation
 
@@ -23,7 +23,7 @@ The next hour begins only once actual active access explicitly approved by Marti
 | CB500 Hornet | CB500FA | 2024 | 62MLR000 |
 | CRF300L | CRF300LA | 2025 | 62K1T000 |
 
-Pony VIN: known within the existing project; CBF125NA 2024 ED suffices for model identification. Do not confuse first registration in 2025 with model year. MAPS > Content Search > select model code from suggestion list > year > Search > Service Manual > HTML. Reset search criteria when switching models. Open shared manuals once and distinguish the variants there. Previously only PDI was listed for CB300R 2024; year 2022 is verified. Pony PDF wiring diagram 240424141110800 (opened locally by Martin as CTFE60.pdf). Do not research the same chapters twice across several model ranges.
+Pony VIN: known within the existing project; CBF125NA 2024 ED suffices for model identification. Do not confuse first registration in 2025 with model year. MAPS > Content Search > select model code from suggestion list > year > Search > Service Manual > HTML. Reset search criteria when switching models. Open shared manuals once and distinguish the variants there. Previously only PDI was listed for CB300R 2024; year 2022 is verified. Pony PDF wiring diagram 240424141110800 (opened locally in the project as CTFE60.pdf). Do not research the same chapters twice across several model ranges.
 
 Before starting (no active tariff): prepare available evidence and worksheet; the user should supply the existing PDF if its use is lawful. Confirm access duration and budget, browser open, no passwords or payment details in report. If WebEPC does not load, check the normal entry point briefly at most, then defer; no technical bypasses. Note expiration time (observe time zone).
 
