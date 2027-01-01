@@ -14,6 +14,8 @@ hide:
 <strong>@oneeightpony</strong>
 <p>Follow the Pony on modifications, rides and adventures.</p>
 <a class="pb-social-profile-link" href="https://www.instagram.com/oneeightpony/">Open Instagram profile <span aria-hidden="true">↗</span></a>
+<a class="pb-social-profile-link" href="https://www.facebook.com/oneeightpony">Open Facebook page <span aria-hidden="true">↗</span></a>
+<a class="pb-social-profile-link" href="https://www.youtube.com/@OneEightPony">Open YouTube channel <span aria-hidden="true">↗</span></a>
 </div>
 </div>
 
