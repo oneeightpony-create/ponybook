@@ -104,7 +104,7 @@ The electrical assignment is verified, not the orientation of the connector face
 - DID 428VI3 chain, 134 links.
 - Chain slack 55–60 mm; wear/limit specification 65 mm; use Honda measurement procedure.
 - Gear ratios 1–6: 37/12 (3.083), 33/17 (1.941), 30/20 (1.500), 27/22 (1.227), 25/24 (1.041), 24/26 (0.923).
-- 14/48 means +7.14% engine speed at the same road speed compared to 15/48; 13/48 +15.38%. Purely mathematical, all else being equal, not proof of mechanical clearance or admissibility. Do not again install a 13-tooth sprocket without verification because Martin observed chain collision with the lock plate/bolts.
+- 14/48 means +7.14% engine speed at the same road speed compared to 15/48; 13/48 +15.38%. Purely mathematical, all else being equal, not proof of mechanical clearance or admissibility. Do not again install a 13-tooth sprocket without verification because the project observed chain collision with the lock plate/bolts.
 
 ## 4. Maintenance and model-year changes
 | Item | Specification |
@@ -150,4 +150,4 @@ Maintenance schedule: inspection at 1,000 km, then in 6,000-km steps; change oil
 - IMU: S2K98500B040023
 - Battery/Charging System Diagram: S2K98500B040026
 
-Collected factual data and calculations for Martin's own workshop planning. No manufacturer drawings stored or reproduced. No further booking. Other open questions: actual fork dimensions, ABS conversion approval, electrical power balance and connector position/wire colours.
+Collected factual data and calculations for the project's own workshop planning. No manufacturer drawings stored or reproduced. No further booking. Other open questions: actual fork dimensions, ABS conversion approval, electrical power balance and connector position/wire colours.
