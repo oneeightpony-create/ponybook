@@ -21,21 +21,21 @@ Die japanische Zubehördokumentation zum gleichen Steckdosen-Artikel nennt eine 
 
 ## 2. Hinweise zur Suche am Fahrzeug
 
-Martins Screenshot der geöffneten PDF CTFE60.pdf zeigt CBF125NA-R (ED, KO), den vollständigen farbigen Schaltplan auf einer Seite. Oben links sind im Optionsbereich die Zubehörsteckdose und Heizgriffe dargestellt. Wegen der Screenshot-Auflösung keine belastbare Pinbelegung oder Streifenfarbe ablesen. Das Original-PDF wurde in dieser Sitzung nicht als hochgeladene Datei gefunden.
+Der projektseitige Screenshot der geöffneten PDF CTFE60.pdf zeigt CBF125NA-R (ED, KO), den vollständigen farbigen Schaltplan auf einer Seite. Oben links sind im Optionsbereich die Zubehörsteckdose und Heizgriffe dargestellt. Wegen der Screenshot-Auflösung keine belastbare Pinbelegung oder Streifenfarbe ablesen. Das Original-PDF wurde in dieser Sitzung nicht als hochgeladene Datei gefunden.
 
-Öffentliche Erfahrungsberichte zur CB125R führen als möglichen Ort für Zubehöranschlüsse die linke Seite unter der Tankverkleidung in der Nähe des Sicherungskastens bzw. einen transparenten Kabelschutz an. Einzelne Berichte nennen auch Anschlüsse unter dem Soziussitz. Kein dokumentierter Nachweis für exakte Lage, Farben, Steckertyp oder Belastbarkeit an Martins EU-JC95 2024. Ein roter abgedeckter Stecker im Heck kann ein Diagnoseanschluss sein; nicht als Zubehörversorgung behandeln. Keine Ableitung der Stromtragfähigkeit aus einem freien Sicherungsplatz. Zuerst Fotos und Typisierung, dann hochohmige Messung, dann Abgleich mit dem Originalschaltplan und ggf. der Zubehör-Montageanleitung. Kein Kabel durchtrennen oder kritische Serienkreise anzapfen.
+Öffentliche Erfahrungsberichte zur CB125R führen als möglichen Ort für Zubehöranschlüsse die linke Seite unter der Tankverkleidung in der Nähe des Sicherungskastens bzw. einen transparenten Kabelschutz an. Einzelne Berichte nennen auch Anschlüsse unter dem Soziussitz. Kein dokumentierter Nachweis für exakte Lage, Farben, Steckertyp oder Belastbarkeit an der EU-JC95 2024 des Projekts. Ein roter abgedeckter Stecker im Heck kann ein Diagnoseanschluss sein; nicht als Zubehörversorgung behandeln. Keine Ableitung der Stromtragfähigkeit aus einem freien Sicherungsplatz. Zuerst Fotos und Typisierung, dann hochohmige Messung, dann Abgleich mit dem Originalschaltplan und ggf. der Zubehör-Montageanleitung. Kein Kabel durchtrennen oder kritische Serienkreise anzapfen.
 
 ## 3. Abgleich mit der vorherigen MAPS-Recherche
 
 Diese Daten wurden bereits während des gebuchten Zugangs erfasst, keine erneute Verifizierung in einer abgelaufenen Sitzung:
-- Werkstatthandbuch 62K98500, CBF125NA 2024 ED. PDF-Schaltplan 240424141110800. Gesamtschaltplan in Martins Chrome als CTFE60.pdf geöffnet.
+- Werkstatthandbuch 62K98500, CBF125NA 2024 ED. PDF-Schaltplan 240424141110800. Gesamtschaltplan im Projektbrowser als CTFE60.pdf geöffnet.
 - Generator-Nennleistung 180 W bei 5.000/min, keine bestätigte Zubehör-Leistungsreserve. Batterie YTZ6V, 12 V/5 Ah. Zündungsplus im PGM-FI-Plan Schwarz/Weiß am geschalteten Hauptzweig; nicht als Belegung des Heizgriffsteckers verstehen.
 - Primäre A/F-Sonde und sekundäre O2-Sonde sind getrennte Kreise. P0420 bestätigt Katüberwachung; keine Umgehung.
 - Showa-Gabeln 41 mm: reale Gesamtlängen, Klemmzonendurchmesser und Gabelfuß-Anschlussmaße fehlen nach wie vor; keine Freigabe zur Kombination. Originalteile und sicherheitskritische Montage nur nach Herstellervorgabe und fachlicher Prüfung.
 
 ## 4. Prioritäten für die Fortsetzung
 
-1. Vollständigen Originalschaltplan aus Martins lokalem Download bereitstellen, soweit die Nutzungsbedingungen die Analyse erlauben. Zubehörzweige und Sicherung, Steckerbezeichnung, Pinpositionen, Farben, Masse und Leitungsverlauf getrennt prüfen. Sonden und DLC anhand des konkreten Plans abgleichen.
+1. Vollständigen Originalschaltplan aus dem lokalen Projektdownload bereitstellen, soweit die Nutzungsbedingungen die Analyse erlauben. Zubehörzweige und Sicherung, Steckerbezeichnung, Pinpositionen, Farben, Masse und Leitungsverlauf getrennt prüfen. Sonden und DLC anhand des konkreten Plans abgleichen.
 2. Montageanleitung zum Anbausatz 08T71-K98-J20 suchen. Kataloge bestätigen Teilenummer, nicht dessen Anschlussplan. Passt der Stecker am Pony, dann einen geeigneten Gegenstecker statt Kabelmanipulation identifizieren.
 3. Elektrische Leistungsbilanz bei Serienlast und typischen Motordrehzahlen messen; separates abgesichertes Zubehörnetz für Heizkleidung erst nach Auslegung. Keine Hochlast an Diagnose- oder Zubehörsteckdosen betreiben.
 4. Gabel-Messprotokoll am realen Pony und geeigneten Spendern durchführen; Rad-/Bremse-/ABS-Geometrie getrennt verifizieren.
