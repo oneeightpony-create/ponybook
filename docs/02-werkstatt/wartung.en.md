@@ -38,6 +38,6 @@ Maintenance schedule: inspection at 1,000 km, then in 6,000-km steps; change oil
 - DID 428VI3 chain, 134 links.
 - Chain slack 55–60 mm; wear/limit specification 65 mm; use Honda measurement procedure.
 - Gear ratios 1–6: 37/12 (3.083), 33/17 (1.941), 30/20 (1.500), 27/22 (1.227), 25/24 (1.041), 24/26 (0.923).
-- 14/48 means +7.14% engine speed at the same road speed compared to 15/48; 13/48 +15.38%. Purely mathematical, all else being equal, not proof of mechanical clearance or admissibility. Do not again install a 13-tooth sprocket without verification because Martin observed chain collision with the lock plate/bolts.
+- 14/48 means +7.14% engine speed at the same road speed compared to 15/48; 13/48 +15.38%. Purely mathematical, all else being equal, not proof of mechanical clearance or admissibility. Do not again install a 13-tooth sprocket without verification because the project observed chain collision with the lock plate/bolts.
 
 Sources: [Workshop data and chapter numbers](../11-quellen/werkstatt-elektrik.md), [source status](../11-quellen/index.md).
