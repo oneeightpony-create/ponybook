@@ -6,6 +6,7 @@ copyright: "© 2026 PonyBook · Bauen · Fahren · Campen · v1.2 Deutsch & Engl
 
 theme:
   name: material
+  font: false
   language: de
   logo: assets/images/oneeightpony-logo.png
   favicon: assets/images/oneeightpony-logo.png
@@ -82,6 +83,7 @@ nav:
   - Downloads: 08-downloads/index.md
   - Chronik: 09-chronik/index.md
   - Über PonyBook: 10-ueber/index.md
+  - Transparenz und Datenschutz: 13-transparenz/index.md
   - Quellen und Recherche:
       - Quellenübersicht: 11-quellen/index.md
       - MAPS-Praxistest: 11-quellen/maps-praxistest.md
@@ -148,6 +150,7 @@ plugins:
             "Downloads": "Downloads"
             "Chronik": "Timeline"
             "Über PonyBook": "About PonyBook"
+            "Transparenz und Datenschutz": "Transparency and privacy"
             "Quellen und Recherche": "Sources and research"
             "Quellenübersicht": "Sources overview"
             "MAPS-Praxistest": "MAPS practical test"
@@ -194,3 +197,12 @@ extra:
     - icon: fontawesome/brands/instagram
       link: https://www.instagram.com/oneeightpony/
       name: Instagram @oneeightpony
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/oneeightpony
+      name: Facebook ONEEIGHTPONY
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@OneEightPony
+      name: YouTube ONEEIGHTPONY
+    - icon: material/shield-account
+      link: https://oneeightpony-create.github.io/ponybook/13-transparenz/
+      name: Transparenz & Datenschutz / Transparency & privacy
