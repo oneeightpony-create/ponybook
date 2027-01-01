@@ -100,7 +100,7 @@ Die Gewinde-DIA-Angabe des Gabeldeckels ist nicht dessen Schlüsselweite oder de
 
 ## 7. Preis-/Zugangsentscheidung
 
-Gebucht: 1 Stunde 10 €. Weitere Optionen im Live-Checkout: 1 Tag 25 €, 7 Tage 80 €, 1 Monat 180 €, Jahr 1.285 €. Achtung: öffentliche FAQ zeigte abweichend 985 € für das Jahr; maßgeblich ist jeweils aktueller Checkout. Vier einzelne Tageszugänge kosten 100 €, eine Woche 80 €. Für geplante 1–3 Tage ist ein Tageszugang bzw. zwei/drei einzelne Tage rechnerisch günstiger. Die Stunde hat bewiesen, dass modellübergreifende Recherche möglich ist; für eine Woche besteht kein Bedarf allein zum Nachweis des Zugriffs. Keine weitere Buchung ohne Martin.
+Gebucht: 1 Stunde 10 €. Weitere Optionen im Live-Checkout: 1 Tag 25 €, 7 Tage 80 €, 1 Monat 180 €, Jahr 1.285 €. Achtung: öffentliche FAQ zeigte abweichend 985 € für das Jahr; maßgeblich ist jeweils aktueller Checkout. Vier einzelne Tageszugänge kosten 100 €, eine Woche 80 €. Für geplante 1–3 Tage ist ein Tageszugang bzw. zwei/drei einzelne Tage rechnerisch günstiger. Die Stunde hat bewiesen, dass modellübergreifende Recherche möglich ist; für eine Woche besteht kein Bedarf allein zum Nachweis des Zugriffs. Keine weitere Buchung ohne ausdrückliche Projektfreigabe.
 
 ## 8. Quellennachweis
 
