@@ -100,7 +100,7 @@ The fork cap thread DIA specification is not its wrench opening size or the nomi
 
 ## 7. Price/access decision
 
-Booked: 1 hour €10. Further options in live checkout: 1 day €25, 7 days €80, 1 month €180, year €1,285. Note: the public FAQ showed a different annual price of €985; the current checkout is decisive in each case. Four individual day passes cost €100, a week €80. For a planned 1–3 days, a day pass or two/three separate days is mathematically cheaper. The hour proved that cross-model research is possible; a week is not needed merely to prove access. No further booking without Martin.
+Booked: 1 hour €10. Further options in live checkout: 1 day €25, 7 days €80, 1 month €180, year €1,285. Note: the public FAQ showed a different annual price of €985; the current checkout is decisive in each case. Four individual day passes cost €100, a week €80. For a planned 1–3 days, a day pass or two/three separate days is mathematically cheaper. The hour proved that cross-model research is possible; a week is not needed merely to prove access. No further booking without explicit project approval.
 
 ## 8. Source references
 
