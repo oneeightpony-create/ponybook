@@ -38,6 +38,6 @@ Wartungsplan: Inspektion 1.000, dann 6.000-km-Schritte; Ölwechsel ebenfalls an 
 - Kette DID 428VI3, 134 Glieder.
 - Kettendurchhang 55–60 mm; Verschleiß-/Grenzangabe 65 mm; Honda-Messmethode verwenden.
 - Gangstufen 1–6: 37/12 (3,083), 33/17 (1,941), 30/20 (1,500), 27/22 (1,227), 25/24 (1,041), 24/26 (0,923).
-- 14/48 bedeutet +7,14 % Motordrehzahl bei gleicher Geschwindigkeit gegenüber 15/48; 13/48 +15,38 %. Rein rechnerisch, bei sonst gleichen Bedingungen, kein Nachweis der mechanischen Freigängigkeit oder Zulässigkeit. 13er Ritzel wegen Martins beobachteter Kettenkollision mit Sicherungsblech/Schrauben nicht erneut ungeprüft montieren.
+- 14/48 bedeutet +7,14 % Motordrehzahl bei gleicher Geschwindigkeit gegenüber 15/48; 13/48 +15,38 %. Rein rechnerisch, bei sonst gleichen Bedingungen, kein Nachweis der mechanischen Freigängigkeit oder Zulässigkeit. 13er Ritzel wegen der am Pony beobachteten Kettenkollision mit Sicherungsblech/Schrauben nicht erneut ungeprüft montieren.
 
 Quellen: [Werkstattdaten und Kapitelnummern](../11-quellen/werkstatt-elektrik.md), [Quellenstatus](../11-quellen/index.md).
