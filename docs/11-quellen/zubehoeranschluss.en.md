@@ -21,21 +21,21 @@ Japanese accessory documentation for the same socket part specifies a power limi
 
 ## 2. Clues for searching on the vehicle
 
-Martin's screenshot of the opened PDF CTFE60.pdf shows CBF125NA-R (ED, KO), the complete coloured wiring diagram on one page. The accessory socket and heated grips are shown in the options area at upper left. The screenshot resolution does not allow reliable reading of the pinout or stripe colour. The original PDF was not found as an uploaded file in this session.
+The project screenshot of the opened PDF CTFE60.pdf shows CBF125NA-R (ED, KO), the complete coloured wiring diagram on one page. The accessory socket and heated grips are shown in the options area at upper left. The screenshot resolution does not allow reliable reading of the pinout or stripe colour. The original PDF was not found as an uploaded file in this session.
 
-Public CB125R experience reports suggest possible accessory connector locations on the left side under the tank trim near the fuse box or in a transparent cable cover. Some reports also mention connectors under the passenger seat. No documented evidence of the exact location, colours, plug type or load capacity on Martin's EU-JC95 2024. A red capped connector at the rear may be a diagnostic connector; do not treat it as an accessory supply. Do not infer current-carrying capacity from an empty fuse position. First take photos and identify the connector type, then perform high-impedance measurements, then compare with the original wiring diagram and, if necessary, the accessory fitting instructions. Do not cut any wire or tap critical factory circuits.
+Public CB125R experience reports suggest possible accessory connector locations on the left side under the tank trim near the fuse box or in a transparent cable cover. Some reports also mention connectors under the passenger seat. No documented evidence of the exact location, colours, plug type or load capacity on the project's EU-JC95 2024. A red capped connector at the rear may be a diagnostic connector; do not treat it as an accessory supply. Do not infer current-carrying capacity from an empty fuse position. First take photos and identify the connector type, then perform high-impedance measurements, then compare with the original wiring diagram and, if necessary, the accessory fitting instructions. Do not cut any wire or tap critical factory circuits.
 
 ## 3. Comparison with previous MAPS research
 
 These data were previously recorded during the booked access period, no re-verification in an expired session:
-- Workshop manual 62K98500, CBF125NA 2024 ED. PDF wiring diagram 240424141110800. Complete wiring diagram opened as CTFE60.pdf in Martin's Chrome.
+- Workshop manual 62K98500, CBF125NA 2024 ED. PDF wiring diagram 240424141110800. Complete wiring diagram opened as CTFE60.pdf in the project browser.
 - Rated alternator power 180 W at 5,000/min, no confirmed power reserve for accessories. Battery YTZ6V, 12 V/5 Ah. Switched positive in the PGM-FI diagram is black/white on the switched main branch; do not interpret as the heated-grip connector pinout.
 - Primary A/F sensor and secondary O2 sensor are separate circuits. P0420 confirms catalyst monitoring; no bypass.
 - Showa 41 mm forks: actual overall lengths, clamping-zone diameters and fork-foot connection dimensions are still missing; no approval to combine them. Original parts and safety-critical installation only according to manufacturer specifications and professional assessment.
 
 ## 4. Priorities for continuation
 
-1. Provide the complete original wiring diagram from Martin's local download insofar as the terms of use allow analysis. Separately check accessory branches and fuse, connector designation, pin positions, colours, ground and wiring route. Compare sensors and DLC against the specific diagram.
+1. Provide the complete original wiring diagram from the local project download insofar as the terms of use allow analysis. Separately check accessory branches and fuse, connector designation, pin positions, colours, ground and wiring route. Compare sensors and DLC against the specific diagram.
 2. Find installation instructions for attachment kit 08T71-K98-J20. Catalogues confirm part number, not its connection diagram. If the connector fits Pony, identify a suitable mating connector instead of manipulating wiring.
 3. Measure electrical power balance under standard loads and typical engine speeds; separate fused accessory network for heated clothing only after design. Do not operate high-current loads on diagnostic or accessory sockets.
 4. Perform fork measurement protocol on the actual Pony and suitable donors; separately verify wheel/brake/ABS geometry.
