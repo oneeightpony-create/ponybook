@@ -2,11 +2,13 @@
 
 Updated: January 1, 2027
 
-ONEEIGHTPONY is an independent, non-commercial motorcycle hobby project by Martin Buchner in Munich, Germany. It is not affiliated with Honda or the accessory manufacturers mentioned. Brand and product names identify the vehicles and parts being discussed.
+ONEEIGHTPONY is an independent, non-commercial motorcycle hobby project based in Munich, Germany. It is not affiliated with Honda or the accessory manufacturers mentioned. Brand and product names identify the vehicles and parts being discussed.
 
-**Contact for rights or privacy enquiries:** [oneeightpony@gmail.com](mailto:oneeightpony@gmail.com).
+**Project contact for rights or privacy enquiries:** [oneeightpony@gmail.com](mailto:oneeightpony@gmail.com).
 
-This page provides supplementary transparency information. It is not yet a complete German legal notice (Impressum): a suitable address for public disclosure has not been established.
+For postal correspondence enquiries, please email the address above.
+
+This page provides provisional contact and transparency information. It is not a complete German legal notice (Impressum); legally required details concerning the provider's identity and address are not yet fully provided.
 
 ## Media and AI
 
@@ -20,7 +22,7 @@ PonyBook is a personal project and experience journal, not an official Honda rep
 
 ## Privacy: current practices
 
-Project contact: Martin Buchner · [oneeightpony@gmail.com](mailto:oneeightpony@gmail.com).
+Project contact: ONEEIGHTPONY · [oneeightpony@gmail.com](mailto:oneeightpony@gmail.com).
 
 - **Website and hosting:** PonyBook is hosted as a static website on GitHub Pages. GitHub states that visitors' IP addresses are logged for security. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) for its processing, recipients, retention and international transfers. The purpose is to make the project available; legitimate interests are operation and security (GDPR Art. 6(1)(f)).
 - **Contact:** Sender details, message content and any attachments are processed to respond (GDPR Art. 6(1)(f), or (b) for relevant contractual enquiries). Email is received using Gmail; see [Google's privacy policy](https://policies.google.com/privacy?hl=en). Messages are retained only as needed for handling the enquiry or meeting legal obligations.
@@ -28,7 +30,7 @@ Project contact: Martin Buchner · [oneeightpony@gmail.com](mailto:oneeightpony@
 - **Browser storage:** PonyBook uses browser features for appearance and navigation. The music player uses local preferences for volume and playback. Browser data can be cleared in browser settings.
 - **Data subject rights:** Subject to legal requirements, rights include access, correction, erasure, restriction, portability, objection, withdrawal of consent and complaint to a data protection authority. Please use the contact above. In Bavaria: [BayLDA](https://www.lda.bayern.de/).
 
-A full privacy notice will be completed after the technical and organisational review.
+A full privacy notice, including the required information identifying the controller, will be completed after the technical and organisational review.
 
 ## Official project channels
 
